@@ -87,11 +87,14 @@ cd NeuroHTTP
 make all
 ./bin/aionic
 
+```
+
 Access the default endpoint:
 
 ```bash
 
 curl http://localhost:8080
+
 ```
 
 🌍 Open Source Goals
